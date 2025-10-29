@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrega Responsive JAP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">LOREM IPSUM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Dolor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sit</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Amet</a></li>
+          <li class="nav-item"><a class="nav-link text-danger fw-bold" href="#">Opciones</a></li>
+        </ul>
+      </div>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Buscar" />
+        <button class="btn btn-outline-secondary" type="submit"><i class="bi bi-search"></i></button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- Carrousel -->
+  <div class="container mt-4">
+    <div id="textCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="alert alert-danger text-center">Vestibulum mollis, tortor ac congue commodo.</div>
+        </div>
+        <div class="carousel-item">
+          <div class="alert alert-danger text-center">Aliquam erat volutpat, sed ut perspiciatis.</div>
+        </div>
+        <div class="carousel-item">
+          <div class="alert alert-danger text-center">Curabitur blandit tempus porttitor.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Layout principal -->
+  <div class="container mt-4">
+    <div class="row g-3">
+      <!-- Menú lateral -->
+      <div class="col-lg-2 col-md-12">
+        <div class="d-grid gap-2">
+          <button class="btn btn-primary">Opción 1</button>
+          <button class="btn btn-primary">Opción 2</button>
+          <button class="btn btn-primary">Opción 3</button>
+          <button class="btn btn-primary">Opción 4</button>
+        </div>
+      </div>
+
+      <!-- Contenido central -->
+      <div class="col-lg-7 col-md-6">
+        <h2>Lorem ipsum...</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum mollis, tortor ac congue commodo...</p>
+        <p>Phasellus eleifend semper tempor. Quisque mi lorem, laoreet eu urna sit amet...</p>
+      </div>
+
+      <!-- Contenido lateral derecho -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card mb-3">
+          <div class="card-body">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="card-body">
+            <p>Vestibulum rhoncus nulla vel odio laoreet, iaculis rhoncus neque porttitor.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Opciones en SM -->
+  <div class="container mt-4 d-lg-none">
+    <div class="row g-3">
+      <div class="col-12"><div class="border p-3 text-center bg-white">Opción 1</div></div>
+      <div class="col-12"><div class="border p-3 text-center bg-white">Opción 2</div></div>
+      <div class="col-12"><div class="border p-3 text-center bg-white">Opción 3</div></div>
+      <div class="col-12"><div class="border p-3 text-center bg-white">Opción 4</div></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
